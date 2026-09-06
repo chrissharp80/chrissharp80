@@ -14,7 +14,7 @@ Most of my repositories are private. This profile links to the live products and
 
 | Project | What it is | Where |
 | --- | --- | --- |
-| **Flow Recovery** | HRV-based recovery tracking for iOS | TestFlight |
+| **Emuqu** | HRV-based recovery tracking for iOS | TestFlight |
 | **Flow Conditions** | Daily readiness + conditions for iOS | TestFlight |
 | **ChordBook** | Chord reference / practice tool for iOS | TestFlight |
 | **Smoke Break** | Focus + break timer for iOS & macOS | — |

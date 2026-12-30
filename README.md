@@ -14,7 +14,9 @@ Most of my repositories are private. This profile links to the live products and
 
 | Project | What it is | Where |
 | --- | --- | --- |
-| **Emuqu** | HRV-based recovery tracking for iOS | TestFlight |
+| **Emuqu** | HRV recovery, sleep and training for iPhone and Apple Watch, from a Polar strap | [App Store](https://apps.apple.com/app/id6758322563) · [emuqu.com](https://emuqu.com) · [source](https://github.com/chrissharp80/emuqu) |
+| **Emuqu for Android** | Native Android app in Kotlin, with Galaxy Watch support | Coming soon · private |
+| **Emuqu Core** | Emuqu's HRV, sleep, recovery, training load and VO2max calculations in one Rust library, shared by iPhone and Android | Private |
 | **Flow Conditions** | Daily readiness + conditions for iOS | TestFlight |
 | **ChordBook** | Chord reference / practice tool for iOS | TestFlight |
 | **Smoke Break** | Focus + break timer for iOS & macOS | — |

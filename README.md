@@ -1,22 +1,41 @@
 # Chris Sharp — ♯
 
-**Systems architect. Grammy-winning musician. I design and build production software by directing AI — one architect, full-stack output.**
+**I ship production software by directing AI. I didn't write a line of Emuqu by hand. I built the system that keeps the AI honest.**
 
-Twelve years at IBM across enterprise networking and blockchain platforms. B.S. in Computer Science at 38. A Grammy for *O Brother, Where Art Thou?* before any of that. Now I ship iOS apps, AI platforms, and formal specifications as a solo architect.
-
-Most of my repositories are private. This profile links to the live products and the writing — where the proof actually is.
+Twelve years at IBM across enterprise networking and blockchain platforms. B.S. in Computer Science at 38. A Grammy for *O Brother, Where Art Thou?* before any of that. Now I work alone and ship what usually takes a team.
 
 🌐 **[chrissharp.dev](https://chrissharp.dev)** &nbsp;·&nbsp; ✉️ **chris@chrissharp.dev** &nbsp;·&nbsp; 📍 Nashville, TN
 
 ---
 
-### Selected work
+### Emuqu: one person, start to finish
+
+[Emuqu](https://emuqu.com) turns every heartbeat of your night into a recovery score you can check. I decided what to build, what is true and how each claim gets proven. AI wrote the code.
+
+| | Status | What it is |
+| --- | --- | --- |
+| **iPhone and Apple Watch** | **Live on the [App Store](https://apps.apple.com/app/id6758322563)** | About 307,000 lines of Swift 6, more than 6,600 tests, 17 languages. [Read the source](https://github.com/chrissharp80/emuqu). |
+| **Android** | **In development. Not released yet.** | A native Kotlin app, being built to work with Galaxy Watch. Private. |
+| **Emuqu Core** | **In development.** | The HRV, sleep, recovery, training load and VO2max math in one Rust library, made to run inside both apps. Private. |
+
+The Android project was created on December 29, 2026. The next day it was recording a real heart, on a real phone, from a chest strap.
+
+### How I build
+
+Anyone can ask an AI for an app. The hard part is knowing when it's wrong. So I made that the job.
+
+1. **One model designs. Others attack it blind.** Fresh models with no memory of the project audit the design, round after round. I rule on every finding. It ends when all that's left is cosmetic.
+2. **The AI can't grade its own homework.** More than 40 scripted gates stand between the code and the app. More than 250 planted violations prove those gates really go red.
+3. **I break my own app on purpose.** A mutation harness damages the score math, the encryption, the medical-claim guard and the data purge. If the tests don't catch it, it doesn't ship.
+4. **A score can't change quietly.** Every number in the scoring code is hashed to a version. Move one without a new version and the build fails.
+5. **New engine, same answers.** To move the math from Swift to Rust, the Swift app writes the answer key: more than 2,000 saved cases. The Rust has to match it.
+
+The method is published: **[Blind-Audit Convergence](https://github.com/chrissharp80/emuqu/blob/main/docs/whitepapers/05-blind-audit-convergence-method.md)**, one of six technical [white papers](https://github.com/chrissharp80/emuqu/tree/main/docs/whitepapers), and the essay **[How I Build Production Software by Directing AI](https://chrissharp80.substack.com/p/how-i-build-production-software-by)**.
+
+### More work
 
 | Project | What it is | Where |
 | --- | --- | --- |
-| **Emuqu** | HRV recovery, sleep and training for iPhone and Apple Watch, from a Polar strap | [App Store](https://apps.apple.com/app/id6758322563) · [emuqu.com](https://emuqu.com) · [source](https://github.com/chrissharp80/emuqu) |
-| **Emuqu for Android** | Native Android app in Kotlin, with Galaxy Watch support | Coming soon · private |
-| **Emuqu Core** | Emuqu's HRV, sleep, recovery, training load and VO2max calculations in one Rust library, shared by iPhone and Android | Private |
 | **Flow Conditions** | Daily readiness + conditions for iOS | TestFlight |
 | **ChordBook** | Chord reference / practice tool for iOS | TestFlight |
 | **Smoke Break** | Focus + break timer for iOS & macOS | — |
